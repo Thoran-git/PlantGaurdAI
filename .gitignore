@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+backend/plantguard.db
+backend/plantguard_rf_models.pkl
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment / OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
